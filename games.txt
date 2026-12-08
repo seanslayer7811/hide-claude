@@ -1,0 +1,3 @@
+# Games played in a window (not full screen): one exe name per line.
+# Full-screen and borderless games are found without being listed here.
+sc2_x64.exe
